@@ -15,3 +15,6 @@ Criterios de aceptación: llegar desde inicio a una ficha, filtrar por texto y t
 
 ## Revisión y corrección
 «Revisa qué ocurre si el usuario recarga la página, escribe “cafe” sin tilde o tiene una entrada anterior con JSON inválido». La primera versión atrapaba el error de lectura, pero al guardar volvía a analizar el mismo JSON inválido, dejando el cuaderno bloqueado. Ahora los datos malformados se recuperan como una lista vacía; el siguiente guardado válido reconstruye la entrada. La lectura del navegador sigue ocurriendo después de la hidratación.
+
+## Validación y entrega
+«Compila con Next.js, comprueba los tipos y recorre el flujo de una receta en el navegador». El build y TypeScript finalizaron correctamente. La API exportó seis registros. En el navegador se abrió el recetario, se buscó naranja, se abrió la ficha de café helado y se guardó en el cuaderno. Tras recargar, la receta seguía presente. Al quitarla, apareció el estado vacío. Para pantallas de hasta 680 px las columnas pasan a una sola y los filtros se apilan.
