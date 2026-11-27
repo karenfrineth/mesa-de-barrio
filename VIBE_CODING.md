@@ -9,3 +9,6 @@ Criterios de aceptación: llegar desde inicio a una ficha, filtrar por texto y t
 
 ## Catálogo y estructura
 «Crea un catálogo tipado de café y cacao, una portada con fotografía del ingrediente y un Route Handler GET. Comparte la misma colección entre la API y las páginas de detalle». La API se genera durante el build. Así se puede alojar el catálogo como una aplicación exportada sin servicios de pago ni claves externas.
+
+## Interacción
+«Implementa el buscador por ingrediente y tiempo con estados de carga, error y reintento. Usa un componente de cliente para los filtros y el cuaderno; mantén las fichas de receta en el servidor». El buscador ignora mayúsculas y tildes. El cuaderno lee después de hidratar y escribe al pulsar el botón de guardado. Se manejan fallos del almacenamiento y cambios en otra pestaña.
