@@ -6,3 +6,6 @@ Herramienta: ChatGPT con Codex. Punto de partida: la consigna de KODIGO. Las ins
 «Diseña un recetario salvadoreño pequeño que ayude a elegir qué preparar según el tiempo disponible y permita guardar recetas. Implementa inicio, explorador, fichas y cuaderno con Next.js 16 y TypeScript. Define qué se ejecuta en servidor y qué necesita el navegador».
 
 Criterios de aceptación: llegar desde inicio a una ficha, filtrar por texto y tiempo, guardar una receta, recuperarla al recargar y quitarla del cuaderno. Se eligió una API de catálogo de solo lectura y almacenamiento local para el cuaderno personal.
+
+## Catálogo y estructura
+«Crea un catálogo tipado de café y cacao, una portada con fotografía del ingrediente y un Route Handler GET. Comparte la misma colección entre la API y las páginas de detalle». La API se genera durante el build. Así se puede alojar el catálogo como una aplicación exportada sin servicios de pago ni claves externas.
