@@ -12,3 +12,6 @@ Criterios de aceptación: llegar desde inicio a una ficha, filtrar por texto y t
 
 ## Interacción
 «Implementa el buscador por ingrediente y tiempo con estados de carga, error y reintento. Usa un componente de cliente para los filtros y el cuaderno; mantén las fichas de receta en el servidor». El buscador ignora mayúsculas y tildes. El cuaderno lee después de hidratar y escribe al pulsar el botón de guardado. Se manejan fallos del almacenamiento y cambios en otra pestaña.
+
+## Revisión y corrección
+«Revisa qué ocurre si el usuario recarga la página, escribe “cafe” sin tilde o tiene una entrada anterior con JSON inválido». La primera versión atrapaba el error de lectura, pero al guardar volvía a analizar el mismo JSON inválido, dejando el cuaderno bloqueado. Ahora los datos malformados se recuperan como una lista vacía; el siguiente guardado válido reconstruye la entrada. La lectura del navegador sigue ocurriendo después de la hidratación.

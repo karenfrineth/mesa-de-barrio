@@ -7,7 +7,10 @@ import s from '../app/mesa.module.css';
 
 const clave='mesa-de-barrio:cuaderno:v1';
 function leer():string[] {
-  const datos:unknown=JSON.parse(localStorage.getItem(clave)??'[]');
+  const texto=localStorage.getItem(clave);
+  if(!texto)return [];
+  let datos:unknown;
+  try { datos=JSON.parse(texto); } catch { return []; }
   return Array.isArray(datos)?datos.filter((v):v is string=>typeof v==='string'):[];
 }
 function useCuaderno(){
